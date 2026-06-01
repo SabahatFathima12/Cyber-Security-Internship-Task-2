@@ -1,0 +1,44 @@
+PHISHING EMAIL ANALYSIS REPORT
+
+Objective:
+To identify phishing characteristics in a suspicious email sample.
+
+Email Overview:
+The email claims that the user's PayPal account has been suspended and requests immediate verification.
+
+Phishing Indicators Identified:
+
+1. Suspicious Sender Address
+
+* Sender: [support@paypa1-security.com](mailto:support@paypa1-security.com)
+* Uses "paypa1" instead of "paypal".
+
+2. Urgent Language
+
+* Subject contains the word "Urgent".
+* Creates panic and pressure.
+
+3. Threatening Content
+
+* Threatens account suspension within 24 hours.
+
+4. Suspicious URL
+
+* Link uses HTTP instead of HTTPS.
+* URL does not belong to the official PayPal domain.
+
+5. Social Engineering Techniques
+
+* Fear
+* Urgency
+* Brand Impersonation
+
+6. Email Spoofing
+
+* Sender attempts to appear as a legitimate PayPal representative.
+
+Risk Assessment:
+Users may lose credentials, financial information, or personal data if they click the malicious link.
+
+Conclusion:
+The email contains multiple phishing indicators and should be considered malicious. Users should avoid clicking links, verify sender authenticity, and report suspicious emails.

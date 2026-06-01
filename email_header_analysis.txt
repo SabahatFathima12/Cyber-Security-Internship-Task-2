@@ -1,0 +1,10 @@
+HEADER ANALYSIS
+
+Sender Address:
+support@paypa1-security.com
+
+Observations:
+1. Domain does not match official PayPal domain.
+2. Possible email spoofing attempt.
+3. Sender identity cannot be trusted.
+4. Email requests immediate action.
